@@ -1,0 +1,6 @@
+# Versions pinned to what these scripts were tested against.
+# The [google-genai] extra is required. Without it crewai raises
+# "Google Gen AI native provider not available" as soon as you build the LLM.
+crewai[google-genai]==1.15.21
+crewai-tools==1.15.21
+python-dotenv==1.2.3

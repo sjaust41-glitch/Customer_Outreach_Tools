@@ -1,0 +1,5 @@
+ls -la ~/Desktop/customer_outreach_tools
+.venv/
+.env
+__pycache__/
+.DS_Store
